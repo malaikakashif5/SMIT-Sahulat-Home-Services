@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: sans-serif;
+    text-decoration: none;
+
+}
+
+.policy-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.policy-box {
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 20px;
+  flex: 1;
+  min-width: 240px;
+}
+
+.policy-box h3 {
+  font-size: 16px;
+  color: #0F172A;
+  margin-bottom: 6px;
+}
+
+.policy-box p {
+  font-size: 13px;
+  color: #64748B;
+}
+
+.faq-box {
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.faq-box h2 {
+  font-size: 18px;
+  color: #0F172A;
+  margin-bottom: 16px;
+}
+
+.faq-card {
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: all;
+}
+
+.faq-card:hover {
+  background-color: #EEF2FF;
+  border-color: #4F46E5;
+}
+
+.faq-card h4 {
+  font-size: 15px;
+  color: #0F172A;
+}
+
+.faq-card p {
+  display: none;
+  font-size: 13px;
+  color: #475569;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #CBD5E1;
+}
+
+.faq-card:hover p {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .policy-box {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .faq-box {
+    padding: 16px;
+  }
+}

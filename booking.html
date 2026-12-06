@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookings</title>
+    <!-- FONT AWESOME CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- CUSTOM STYLE SHEET -->
+    <link rel="stylesheet" href="./service.css" />
+    <!-- CUSTOM STYLE SHEET -->
+    <link rel="stylesheet" href="./style.css" />
+        <!-- CUSTOM STYLE SHEET -->
+    <link rel="stylesheet" href="./booking.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- LEFT SIDEBAR -->
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <a href="./index.html" class="logo">
+            <img
+              src="./assest/images/sahulat-logo-transparent (1).png"
+              alt="Sahulat"
+            />
+          </a>
+          <nav class="side-nav">
+            <a href="./index.html" class="nav-link"
+              ><i class="fa-solid fa-table-cells-large"></i> Dashboard</a
+            >
+            <a href="./service.html" class="nav-link"
+              ><i class="fa-solid fa-wand-magic-sparkles"></i> Services</a
+            >
+            <a href="./bookings.html" class="nav-link active"
+              ><i class="fa-regular fa-calendar"></i> Bookings</a
+            >
+            <a href="./wallet.html" class="nav-link"
+              ><i class="fa-solid fa-wallet"></i> Wallet</a
+            >
+            <a href="#notifications" class="nav-link space-between">
+              <span><i class="fa-regular fa-bell"></i> Notifications</span>
+              <span class="notif-badge">1</span>
+            </a>
+            <a href="./faq.html" class="nav-link">
+              <i class="fa-regular fa-circle-question"></i> Policies & FAQ
+            </a>
+            <a href="#settings" class="nav-link">
+              <i class="fa-solid fa-gear"></i> Settings
+            </a>
+          </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="wallet-card">
+            <small>Sahulat Wallet</small>
+            <h3>PKR 5,000</h3>
+          </div>
+          <div class="user-profile">
+            <div class="user-left">
+              <div class="avatar">NE</div>
+              <div>
+                <h4>neha</h4>
+                <p>Customer</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!--  MAIN SIDE -->
+      <div class="mainside">
+        <div class="top-header">
+          <h1>My Bookings</h1>
+          <a href="./index.html" class="link-blue">← Dashboard</a>
+        </div>
+
+        <div class="bottom-panels">
+          <div class="panel left-panel">
+            <h3>Book Service</h3>
+            <form class="mini-form">
+              <input type="text" placeholder="Full Name" required />
+              <input type="tel" placeholder="Phone (03001234567)" required />
+              <input type="date" required />
+              <button type="submit" class="btn-primary">Confirm</button>
+            </form>
+          </div>
+
+          <div class="panel right-panel">
+            <h3>Active Booking</h3>
+            <div class="mini-card">
+              <div>
+                <h4>Master Electrician</h4>
+                <p>DHA Phase 6 • 7 Dec</p>
+              </div>
+              <span class="status-ok">Confirmed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

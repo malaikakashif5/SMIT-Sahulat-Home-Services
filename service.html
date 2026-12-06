@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>service</title>
+    <!-- FONT AWESOME CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- CUSTOM STYLE SHEET -->
+    <link rel="stylesheet" href="./service.css" />
+    <!-- CUSTOM STYLE SHEET -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <a href="./index.html" class="logo">
+            <img
+              src="./assest/images/sahulat-logo-transparent (1).png"
+              alt="Sahulat"
+            />
+          </a>
+
+          <nav class="side-nav">
+            <a href="./index.html" class="nav-link">
+              <i class="fa-solid fa-table-cells-large"></i> Dashboard
+            </a>
+            <a href="./service.html" class="nav-link active">
+              <i class="fa-solid fa-wand-magic-sparkles"></i> Services
+            </a>
+            <a href="./booking.html" class="nav-link">
+              <i class="fa-regular fa-calendar"></i> Bookings
+            </a>
+            <a href="./wallet.html" class="nav-link">
+              <i class="fa-solid fa-wallet"></i> Wallet
+            </a>
+            <a href="#notifications" class="nav-link space-between">
+              <span><i class="fa-regular fa-bell"></i> Notifications</span>
+              <span class="notif-badge">1</span>
+            </a>
+            <a href="./faq.html" class="nav-link">
+              <i class="fa-regular fa-circle-question"></i> Policies & FAQ
+            </a>
+            <a href="#settings" class="nav-link">
+              <i class="fa-solid fa-gear"></i> Settings
+            </a>
+          </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="wallet-card">
+            <small>Sahulat Wallet</small>
+            <h3>PKR 5,000</h3>
+          </div>
+
+          <div class="user-profile">
+            <div class="user-left">
+              <div class="avatar">NE</div>
+              <div>
+                <h4>neha</h4>
+                <p>Customer</p>
+              </div>
+            </div>
+            <a href="#logout" class="logout-icon" title="Logout">
+              <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </a>
+          </div>
+        </div>
+      </aside>
+      <!-- LEFT SIDEBAR END -->
+
+      <!--  MAINSIDE -->
+      <div class="mainside">
+        <div class="top-header">
+          <div>
+            <h1>Service Marketplace</h1>
+            <p>Verified home, health, and tutoring services in Karachi</p>
+          </div>
+          <a href="./index.html" class="link-blue">← Back to Dashboard</a>
+        </div>
+
+        <!--  Filter Bar -->
+        <div class="filter-box">
+          <div class="filter-row">
+            <div class="search-input">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input
+                type="text"
+                placeholder="Search electrician, plumber, tutor..."
+              />
+            </div>
+            <select class="filter-select">
+              <option>All Categories</option>
+              <option>Home Services</option>
+              <option>Health</option>
+              <option>Tutoring</option>
+            </select>
+          </div>
+        </div>
+
+        <!--  Service Cards -->
+        <div class="cards-list">
+          <div class="service-card">
+            <div class="card-header">
+              <span class="cat-label">Tutoring</span>
+              <span class="verified-pill">✔ Verified</span>
+            </div>
+            <h3>Online Teaching</h3>
+            <p class="desc">Gulshan-e-Iqbal • ★ 4.9</p>
+            <div class="card-footer">
+              <h4>PKR 2,000</h4>
+              <a href="./bookings.html" class="btn-primary">Book Now</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="card-header">
+              <span class="cat-label">Home Services</span>
+              <span class="verified-pill">✔ Verified</span>
+            </div>
+            <h3>Master Electrician</h3>
+            <p class="desc">DHA Phase 6 • ★ 4.8</p>
+            <div class="card-footer">
+              <h4>PKR 1,200</h4>
+              <a href="./bookings.html" class="btn-primary">Book Now</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="card-header">
+              <span class="cat-label">Health</span>
+              <span class="verified-pill">✔ Verified</span>
+            </div>
+            <h3>Home Lab Checkup</h3>
+            <p class="desc">PECHS • ★ 5.0</p>
+            <div class="card-footer">
+              <h4>PKR 2,500</h4>
+              <a href="./bookings.html" class="btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

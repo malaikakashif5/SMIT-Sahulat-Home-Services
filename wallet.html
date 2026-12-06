@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sahulat — Wallet</title>
+    <!-- FONT AWESOME CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cloudflare.com"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- CUSTOM STYLE SHEET -->
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./wallet.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+
+      <!-- LEFT SIDEBAR -->
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <a href="./index.html" class="logo">
+            <img src="./assest/images/sahulat-logo-transparent (1).png" alt="Sahulat" />
+          </a>
+          <nav class="side-nav">
+            <a href="./index.html" class="nav-link"><i class="fa-solid fa-table-cells-large"></i> Dashboard</a>
+            <a href="./service.html" class="nav-link"><i class="fa-solid fa-wand-magic-sparkles"></i> Services</a>
+            <a href="./booking.html" class="nav-link"><i class="fa-regular fa-calendar"></i> Bookings</a>
+            <a href="./wallet.html" class="nav-link active"><i class="fa-solid fa-wallet"></i> Wallet</a>
+            <a href="./faq.html" class="nav-link"><i class="fa-regular fa-circle-question"></i> Policies & FAQ</a>
+          </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="wallet-card">
+            <small>Sahulat Wallet</small>
+            <h3>PKR 5,000</h3>
+          </div>
+          <div class="user-profile">
+            <div class="user-left">
+              <div class="avatar">NE</div>
+              <div><h4>neha</h4><p>Customer</p></div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- RIGHT MAIN SIDE (SHORT WALLET) -->
+      <div class="mainside">
+        <div class="top-header">
+          <h1>Sahulat Wallet</h1>
+          <a href="./index.html" class="link-blue">← Dashboard</a>
+        </div>
+
+        <div class="wallet-row">
+          <!-- Balance Box -->
+          <div class="panel wallet-box">
+            <small class="cat-label">Available Balance</small>
+            <h2>PKR 5,000</h2>
+            <p class="desc">Pay via JazzCash, EasyPaisa, or Raast</p>
+            <a href="./booking.html" class="btn-primary">+ Add Money</a>
+          </div>
+
+        
+          <div class="panel wallet-box">
+            <h3>Recent Transaction</h3>
+            <div class="tx-item">
+              <div>
+                <h4>Welcome Bonus</h4>
+                <p>6 Dec 2026</p>
+              </div>
+              <span class="tx-plus">+ PKR 5,000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </body>
+</html>
