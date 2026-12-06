@@ -1,0 +1,25 @@
+*{
+     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: sans-serif;
+    text-decoration: none;
+}
+.mini-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+}
+
+.mini-form input {
+  padding: 10px;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+}
+
+.mini-form button {
+  border: none;
+  cursor: pointer;
+}

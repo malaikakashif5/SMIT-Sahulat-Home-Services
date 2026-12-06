@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings</title>
+    <!-- FONT AWESOME CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- CUSTOM STYLE SHEET -->
+    <link rel="stylesheet" href="./setting.css" />
+    <!-- CUSTOM STYLE SHEET -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- LEFT SIDEBAR -->
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <a href="./index.html" class="logo">
+            <img
+              src="./assest/images/sahulat-logo-transparent (1).png"
+              alt="Sahulat"
+            />
+          </a>
+          <div class="menu-wrap">
+            <div class="menu-icon">
+              <i class="fa-solid fa-bars"></i>
+            </div>
+            <nav class="side-nav">
+              <a href="./index.html" class="nav-link"
+                ><i class="fa-solid fa-table-cells-large"></i> Dashboard</a
+              >
+              <a href="./service.html" class="nav-link"
+                ><i class="fa-solid fa-wand-magic-sparkles"></i> Services</a
+              >
+              <a href="./bookings.html" class="nav-link"
+                ><i class="fa-regular fa-calendar"></i> Bookings</a
+              >
+              <a href="./wallet.html" class="nav-link"
+                ><i class="fa-solid fa-wallet"></i> Wallet</a
+              >
+              <a href="./faq.html" class="nav-link"
+                ><i class="fa-regular fa-circle-question"></i> Policies & FAQ</a
+              >
+              <a href="./setting.html" class="nav-link active"
+                ><i class="fa-solid fa-gear"></i> Settings</a
+              >
+            </nav>
+          </div>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="wallet-card">
+            <small>Sahulat Wallet</small>
+            <h3>PKR 5,000</h3>
+          </div>
+          <div class="user-profile">
+            <div class="user-left">
+              <div class="avatar">NE</div>
+              <div>
+                <h4>malaika</h4>
+                <p>Customer</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- RIGHT MAIN SIDE -->
+      <div class="mainside">
+        <div class="top-header">
+          <h1>Settings</h1>
+          <a href="./index.html" class="btn-primary">← Dashboard</a>
+        </div>
+
+        <div class="panel">
+          <form class="mini-form">
+            <input type="text" value="Malaika" placeholder="Name" />
+            <input type="tel" value="0300-0000000" placeholder="Phone" />
+            <button type="submit" class="btn-primary">Save</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

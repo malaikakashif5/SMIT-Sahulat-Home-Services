@@ -7,7 +7,8 @@
     <!-- FONT AWESOME CDN -->
     <link
       rel="stylesheet"
-      href="https://cloudflare.com"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
@@ -17,20 +18,37 @@
   </head>
   <body>
     <div class="wrapper">
-
       <!-- LEFT SIDEBAR -->
       <aside class="sidebar">
         <div class="sidebar-top">
           <a href="./index.html" class="logo">
-            <img src="./assest/images/sahulat-logo-transparent (1).png" alt="Sahulat" />
+            <img
+              src="./assest/images/sahulat-logo-transparent (1).png"
+              alt="Sahulat"
+            />
           </a>
-          <nav class="side-nav">
-            <a href="./index.html" class="nav-link"><i class="fa-solid fa-table-cells-large"></i> Dashboard</a>
-            <a href="./service.html" class="nav-link"><i class="fa-solid fa-wand-magic-sparkles"></i> Services</a>
-            <a href="./booking.html" class="nav-link"><i class="fa-regular fa-calendar"></i> Bookings</a>
-            <a href="./wallet.html" class="nav-link active"><i class="fa-solid fa-wallet"></i> Wallet</a>
-            <a href="./faq.html" class="nav-link"><i class="fa-regular fa-circle-question"></i> Policies & FAQ</a>
-          </nav>
+          <div class="menu-wrap">
+            <div class="menu-icon">
+              <i class="fa-solid fa-bars"></i>
+            </div>
+            <nav class="side-nav">
+              <a href="./index.html" class="nav-link"
+                ><i class="fa-solid fa-table-cells-large"></i> Dashboard</a
+              >
+              <a href="./service.html" class="nav-link"
+                ><i class="fa-solid fa-wand-magic-sparkles"></i> Services</a
+              >
+              <a href="./booking.html" class="nav-link"
+                ><i class="fa-regular fa-calendar"></i> Bookings</a
+              >
+              <a href="./wallet.html" class="nav-link active"
+                ><i class="fa-solid fa-wallet"></i> Wallet</a
+              >
+              <a href="./faq.html" class="nav-link"
+                ><i class="fa-regular fa-circle-question"></i> Policies & FAQ</a
+              >
+            </nav>
+          </div>
         </div>
 
         <div class="sidebar-bottom">
@@ -41,7 +59,10 @@
           <div class="user-profile">
             <div class="user-left">
               <div class="avatar">NE</div>
-              <div><h4>neha</h4><p>Customer</p></div>
+              <div>
+                <h4>malaika</h4>
+                <p>Customer</p>
+              </div>
             </div>
           </div>
         </div>
@@ -63,7 +84,6 @@
             <a href="./booking.html" class="btn-primary">+ Add Money</a>
           </div>
 
-        
           <div class="panel wallet-box">
             <h3>Recent Transaction</h3>
             <div class="tx-item">
@@ -76,7 +96,6 @@
           </div>
         </div>
       </div>
-
     </div>
   </body>
 </html>
